@@ -25,7 +25,7 @@ module('Unit | Utility | deposit-agreement', (hooks) => {
       inputOptions: { agree: 'I agree', noAgree: 'I do not agree' },
     });
 
-  test('agreement is a named, focusable region inside the dialog', async function (assert) {
+  test('agreement is a named, focusable region inside the dialog', function (assert) {
     fireAgreement('NON-EXCLUSIVE LICENSE FOR USE OF MATERIALS');
 
     const region = '.swal2-popup[role="dialog"] .swal2-html-container [data-test-deposit-agreement]';
